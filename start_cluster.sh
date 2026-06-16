@@ -8,7 +8,7 @@ sudo /usr/local/bin/etcd --listen-client-urls http://127.0.0.1:2379 --advertise-
 
 # Step 2: Wait 3 seconds and verify etcd is awake and answering requests
 sleep 3
-curl http://127.0.0
+curl http://127.0.0.1:2379/version
 
 # Step 3: Start your containerd container runtime engine
 sudo systemctl start containerd
